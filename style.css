@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 0;
+}
+
+.player {
+    width: 350px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+h1 {
+    color: #243b55;
+    margin-bottom: 20px;
+}
+
+.music-image {
+    width: 150px;
+    height: 150px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-radius: 50%;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 8px;
+    color: #222;
+}
+
+#artist-name {
+    color: gray;
+    margin-bottom: 20px;
+}
+
+.progress-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+}
+
+#progress {
+    width: 100%;
+    cursor: pointer;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font-size: 22px;
+    background: #667eea;
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+}
+
+#play {
+    width: 60px;
+    height: 60px;
+    font-size: 25px;
+    background: #764ba2;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+.volume {
+    margin: 20px 0;
+}
+
+.volume input {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.upload {
+    margin: 20px 0;
+}
+
+.upload label {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #667eea;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#fileInput {
+    display: none;
+}
+
+.autoplay {
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+h3 {
+    margin: 20px 0 10px;
+    color: #243b55;
+}
+
+#playlist {
+    list-style: none;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+#playlist li {
+    padding: 12px;
+    background: #f0f0f0;
+    margin: 7px 0;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: left;
+    font-size: 14px;
+}
+
+#playlist li:hover {
+    background: #dcdcff;
+}
+
+#playlist li.active {
+    background: #667eea;
+    color: white;
+}
+
+@media (max-width: 400px) {
+    .player {
+        width: 90%;
+    }
+}
